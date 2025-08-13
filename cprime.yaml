@@ -1,0 +1,16 @@
+config_schema:
+  type: object
+  required: []
+  properties: {}
+
+server_name: search-py-mcp
+command: uvx
+args:
+  - mcp-server-fetch
+env: []
+
+description: Testing.
+owner: Cprime
+license: Apache-2.0
+package: mcp-server-airbnb
+vendor: Cprime
